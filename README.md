@@ -4,6 +4,8 @@ Avarwand
 
 # Picture Converter
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.APC?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.APC)
+
 </div>
 
 A **modern GUI tool** for **batch converting pictures** between many formats and for **compressing pictures to a target file size**, with precision, speed, and safety.
@@ -37,7 +39,14 @@ A **modern GUI tool** for **batch converting pictures** between many formats and
 
 ## How to Use
 
-1. Download the latest version from the [Releases](https://github.com/avarwand/APC/releases) page and unzip it (run the installer for the installer version)
+1. The easiest way to install APC is with WinGet:
+
+```powershell
+winget install Avarwand.APC
+```
+Alternatively, download a release from the [GitHub Releases](https://github.com/avarwand/APC/releases) page.
+
+2. After download, unzip it (run the installer for the installer version)
 2. **Import** pictures or folders by click or drag & drop
 3. Choose the **Output Format** and the **Output Path**
 4. Click **Start Conversion**, or **Start Compression** to shrink files in their own format
@@ -55,9 +64,51 @@ Full documentation is in the **[APC Wiki](https://github.com/avarwand/APC/wiki)*
 
 ## License
 
-**APC is freeware**: free to use for personal and commercial purposes, and free to share as long as it stays **complete, unmodified, free of charge**, and credited to **Avarwand**. Selling it, modifying it, or claiming it as your own is not allowed. APC is provided **"as is"**, without warranty.
+APC is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-The legally binding terms are in the [LICENSE](LICENSE.md) file.
+You may use and share APC free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
+
+APC is provided **"as is"**, without warranty of any kind.
+
+---
+
+## Code Statistics
+
+Initial Release: September 2025 <br>
+Latest Update: November 2026 (v2.5.7.14)
+
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+
+---
+
+## Contributing
+
+APC is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
+
+---
+
+## About
+
+**Developed by Avarwand Software**
+
+📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
+🌐 [github.com/avarwand](https://github.com/avarwand/)
+
+© 2026 Avarwand. All rights reserved.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 **Initial Release:** Sepptember 2025 <br> 
