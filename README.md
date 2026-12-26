@@ -96,29 +96,3 @@ Suggestions, bug reports, and improvement ideas are welcome. Pull requests are c
 🌐 [github.com/avarwand](https://github.com/avarwand/)
 
 © 2026 Avarwand. All rights reserved.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Initial Release:** Sepptember 2025 <br> 
-**Latest Update:** November 2026 (v2.5.7.14)
-
----
-
-## Contact
-
-📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
-🌐 [github.com/avarwand](https://github.com/avarwand/)
-
-© 2025–2026 Avarwand. All rights reserved.
